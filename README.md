@@ -6,28 +6,11 @@ Versão estática da interface do projeto acadêmico Monitor Neural Financeiro, 
 
 Abra `index.html` no navegador após extrair todos os arquivos juntos. Não é necessário instalar Python, Streamlit, Ollama, Node ou modelos neurais. Se preferir servir localmente, execute `python -m http.server 8000` na pasta e abra `http://localhost:8000`.
 
-## Publicar no GitHub Pages
+## Acesse o site
 
-1. Crie um **novo** repositório público chamado `monitor-neural-financeiro` em https://github.com/new. Não reutilize o repositório privado ou a pasta do projeto original.
-2. Extraia o ZIP público e envie apenas seu conteúdo para a raiz do repositório (`index.html` deve ficar na raiz). Confirme o commit na branch `main`.
-3. Em **Settings → Pages**, selecione **Deploy from a branch**, branch `main`, pasta `/(root)` e salve.
-4. Após a publicação indicada pelo GitHub, visite `https://SEU-USUARIO.github.io/monitor-neural-financeiro/` (substitua pelo seu nome de usuário). O endereço efetivo consta em Settings → Pages.
+**[Acessar o Monitor Neural Financeiro — demonstração pública](https://viniciusvluna.github.io/monitor-neural-financeiro/)**
 
-Documentação oficial: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-
-### Alternativa com Git (opcional)
-
-Na pasta pública extraída, com Git instalado, depois de criar o repositório vazio:
-
-```sh
-git init -b main
-git add index.html styles.css dados.js app.js glossario.js README.md .gitignore .nojekyll
-git commit -m "Publica demonstracao sintetica do Monitor Neural Financeiro"
-git remote add origin https://github.com/SEU-USUARIO/monitor-neural-financeiro.git
-git push -u origin main
-```
-
-Use autenticação normal do GitHub/Git Credential Manager. Não coloque tokens na URL nem no código. Configure Pages como descrito acima.
+A versão demonstrativa está hospedada no GitHub Pages e funciona diretamente no navegador, sem instalação, chave de API ou dados financeiros reais.
 
 ## Funcionalidades
 
